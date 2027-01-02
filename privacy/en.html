@@ -19,7 +19,7 @@
 </nav>
 <main>
 <h1>Privacy Policy</h1>
-<p class="meta">Person Info Card · Date: 26 December 2026</p>
+<p class="meta">Person Info Card · Date: 2 January 2027</p>
 
 <h2>What the app stores</h2>
 <p>The app stores what you type or add:</p>
@@ -31,21 +31,21 @@
 <p>If you take details from Contacts, the app receives only the person you pick and keeps the details only if you save them; it makes no link to your contacts and does not sync with them.</p>
 
 <h2>Where it is kept</h2>
-<p>Your cards are kept on your device. If iCloud is on, they are also stored in your private iCloud space. Your iPhone backup contains your cards too.</p>
+<p>Your cards are kept on your device. If iCloud is on, they are also stored in your private iCloud space. Your iPhone backup contains your cards too. If you allow calendar access, your reminders, with people's names, are also written to your calendar (see "Reminders" below).</p>
 <p>The developer cannot see your cards unless you send them.</p>
 <p>The app contains no analytics code. Apple may show the developer crash reports and aggregate usage numbers, subject to Apple's own settings and terms.</p>
 <p>There are no ads and no tracking.</p>
 
 <h2>Encryption</h2>
-<p>The fields are encrypted in iCloud. If Advanced Data Protection is off, Apple holds the keys.</p>
+<p>The fields are encrypted in iCloud. If Advanced Data Protection is off, Apple holds the keys. Reminders written to the calendar are an exception: iCloud Calendar is not end-to-end encrypted.</p>
 <p>The links between records, the number of records and their timestamps are visible.</p>
 <p>Resetting your encryption keys can destroy the copy in iCloud, and your cards can also disappear from your phones. Make a backup before the reset, and restore from it afterwards.</p>
 
 <h2>App Lock and settings</h2>
 <p>App Lock is optional, off at first, and opens through iOS with Face ID, Touch ID or your iPhone passcode.</p>
 <p>App Lock covers the screen; it does not encrypt data. Face and fingerprint information never reaches the app, and the app does not see your passcode either.</p>
-<p>Anyone who knows your phone's passcode can open the app. Deleting and reinstalling the app turns the lock off. The lock does not hide names in notifications.</p>
-<p>Your theme and lock settings stay on your phone.</p>
+<p>Anyone who knows your phone's passcode can open the app. Deleting and reinstalling the app turns the lock off. The lock does not hide names in notifications or names written to the calendar; these can show in Calendar, in widgets and on a Mac.</p>
+<p>Your theme, lock and calendar settings stay on your phone.</p>
 
 <h2>Backup, export and restore</h2>
 <p>A backup file is made only when you ask for it ("Back Up" in Settings). It holds all your people with their notes, photos, groups, reminders and accounts on social media and apps for meeting people.</p>
@@ -54,16 +54,17 @@
 <p>"Restore from Backup" adds only missing people; it does not change or delete the ones you have.</p>
 
 <h2 id="delete">Deleting data and withdrawing permission</h2>
-<p>Deleting the app does not delete the iCloud copy. The safe order for deleting everything is:</p>
+<p>Deleting the app does not delete the iCloud copy or the events in your calendar. The safe order for deleting everything is:</p>
 <ol>
+<li>On all your phones, turn off "Show Reminders in Calendar", then delete the "Person Card" calendar in Calendar. If a phone was set to another language, the calendar can be named "Kişi Kartı", "Infokarte", "Fichas" or "Fiches".</li>
 <li>Delete the app from all your devices.</li>
 <li>Then delete the iCloud data: Settings &gt; your name &gt; iCloud &gt; Storage &gt; Person Card and delete the data.</li>
 </ol>
 <p>Device backups may still contain things you deleted. If you sign out of iCloud, the list may become empty. Delete the backup and text files you saved yourself.</p>
-<p>You can withdraw the permissions you gave: turn off notifications and iCloud use in the Settings app on your iPhone.</p>
+<p>You can withdraw the permissions you gave: turn off notifications and iCloud use in the Settings app on your iPhone. You can turn off calendar access there too; events already written stay.</p>
 
 <h2>Sharing and copying</h2>
-<p>The app does not share data on its own. Copy, opening a social account, backup, export and sending feedback work only when you tap.</p>
+<p>If you have allowed calendar access, the app writes your reminders to your calendar on its own. Apart from that, it does not share data on its own. Copy, opening a social account, backup, export and sending feedback work only when you tap.</p>
 <p>If Universal Clipboard is on, a copied value also reaches your other devices.</p>
 
 <h2>Reminders</h2>
@@ -75,7 +76,9 @@
 </ul>
 <p>A second phone using the same iCloud account can also show the notification. A reminder you deleted or changed can still appear there in its old form until the app is opened on that phone. If the iCloud account changes, this can happen on the phone where you set it too.</p>
 <p>If you turn on "Ring as alarm" for a reminder, iOS asks for permission and an iPhone alarm is set instead of a notification. The alarm shows the reminder text, not the person's name, also on the lock screen. Without the permission the reminder arrives as a notification. A second phone can ring it too if alarms are allowed there. You can turn the permission off in the Settings app on your iPhone.</p>
-<p>If you tap "Add to Calendar" for a birthday or a reminder, the app fills in the iPhone's event screen: for a birthday, with the person's name, the birthday's day and month and a yearly repeat; for a reminder, with the person's name, the reminder text, date, time and repeat. These go to your calendar only when you tap "Add" on that screen. If you do, the event stays in the calendar you chose, and that calendar's syncing and sharing rules apply. Later changes or deletions in the app do not change the event; you delete it in your calendar. The app does not read your calendar.</p>
+<p>If "Show Reminders in Calendar" is on and you allow calendar access, the app writes your reminders into its own calendar, named "Person Card". The calendar gets the person's name, the reminder text, date, time and repeat; for a birthday, the name, day and month. Each event also has a code that lets the app recognise it. None of this goes to the developer. The calendar is created in iCloud, or only on your phone if iCloud Calendar isn't available. iCloud Calendar is not end-to-end encrypted; Apple holds the keys. Turning off the app's use of iCloud does not stop this; if iCloud Calendar is on, reminders are still written there. If you share the calendar, everyone you share it with sees what is in it. Apps with calendar access can see it too.</p>
+<p>The app writes only to its own calendar. To find it, the app looks at the names of your calendars. If an iCloud or on-phone calendar is named "Kişi Kartı", "Person Card", "Infokarte", "Fichas" or "Fiches" (the app's name in its languages), the app also looks at its events, to see whether they are its own. There it may delete only events written by this app, on this phone or another, and copies of them. It keeps and changes nothing else. It does not read events in your other calendars.</p>
+<p>Changes you make to these events in Calendar do not last; notes, a place or guests you add are lost when the reminder or person changes or is deleted. If you copy an event within this calendar, the copy may be deleted too when the reminder changes or is deleted. Deleting a reminder or a person removes its events. To stop, turn the switch off in the app's Settings screen: the events this phone has on record are deleted, and the calendar itself stays. Older events can remain if you deleted and reinstalled the app, or if iCloud Calendar was off at that moment. Events you moved to another calendar also remain. To remove everything the app wrote to its calendar, delete that calendar in Calendar. Turn it off on your second phone too. If you withdraw access in the iPhone Settings app, nothing new is written and what is there stays.</p>
 
 <h2>Accounts on social media and apps for meeting people</h2>
 <p>The accounts on social media and apps for meeting people that you add are stored on your device and, if iCloud is on, also in your private iCloud space. The developer cannot see your cards unless you send them.</p>
@@ -91,6 +94,20 @@
 
 <h2>These web pages</h2>
 <p>The pages are hosted on GitHub. GitHub can see the IP address of anyone who opens a page.</p>
+
+<h2>Legal basis and your rights</h2>
+<p>You send personal data to the developer only by support email: your address, what you write and attach, the app and iOS versions and the phone model. It is processed to answer you and to fix problems. The legal basis relied on is legitimate interests: Article 6(1)(f) of the GDPR in the European Union, Article 5(2)(f) of the KVKK in Türkiye.</p>
+<p>For the data in that email, you can ask to:</p>
+<ul>
+<li>Know whether your data is processed, and access it</li>
+<li>Have wrong or incomplete data corrected</li>
+<li>Have your data deleted</li>
+</ul>
+<p><strong>Right to object:</strong> if you are in the European Union, you can object to this processing at any time, for reasons related to your own situation (GDPR Article 21). You can also ask for the processing to be restricted (GDPR Article 18).</p>
+<p>If you are in Türkiye, you can also learn why your data is processed and who it is passed to, and ask for compensation if unlawful processing causes you damage. The full list of rights is in Article 11 of the KVKK.</p>
+<p>To exercise these rights, write to the contact address below.</p>
+<p>You also have the right to complain. In the European Union, you can complain to the data protection authority of the country you live in. In Türkiye, first write to the address below; if that does not settle it, you can complain to the Personal Data Protection Board (Kişisel Verileri Koruma Kurulu).</p>
+<p>The email provider and GitHub may also process data outside the country you live in.</p>
 
 <h2>Who is responsible, contact and changes</h2>
 <p>Responsible person: Göktuğ Oktay</p>
